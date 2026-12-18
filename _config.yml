@@ -90,7 +90,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: "pixeltheorem blog" # blog_name will be displayed in your blog page
-blog_description: Learning and building AI from scratch with math and algorithms.
+blog_description: Learning AI, hand-written by a human.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

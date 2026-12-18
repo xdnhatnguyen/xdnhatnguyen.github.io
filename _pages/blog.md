@@ -23,7 +23,7 @@ pagination:
     <div class="portfolio-hero-copy">
       <p class="portfolio-kicker">— Research & Life Notes</p>
       <h1>pixeltheorem<br><em>blog.</em></h1>
-      <p class="portfolio-hero-description">Learning and building AI from scratch with math, algorithms, and personal musings.</p>
+      <p class="portfolio-hero-description">Learning AI, hand-written by a human.</p>
     </div>
     <p class="portfolio-hero-aside">Small proofs.<br>Useful questions.<br>Shared in public.</p>
     <p class="portfolio-index" aria-hidden="true">— 01 / 04 · Blog</p>

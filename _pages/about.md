@@ -49,7 +49,7 @@ announcements:
           loading="eager"
         >
         <img
-          src="{{ 'assets/img/avt_0.png' | relative_url }}"
+          src="{{ 'assets/img/avt2.jpg' | relative_url }}"
           alt="Minh Nhat Nguyen — Light mode avatar"
           class="about-profile-img only-light"
           loading="eager"
